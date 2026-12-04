@@ -56,7 +56,7 @@ Please do not claim the character or original assets as your own.
 
 For permissions regarding reuse, redistribution, or inclusion in other projects, contact the creator.
 
-[creator's email](https://mail.google.com/mail/?view=cm&fs=1&to=altrhioreynes@gmail.com)
+[creator's email](altrhioreynes@gmail.com)
 
 ---
 
