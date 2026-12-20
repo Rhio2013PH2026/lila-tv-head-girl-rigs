@@ -1,6 +1,6 @@
-# LILA THE TV HEAD GIRL — RIGS
+# LILA "SAPPHIRE" THE TV HEAD GIRL — RIGS
 
-Lila the TV head girl rigs for creative projects.
+Lila "Sapphire" the TV head girl rigs for creative projects.
 
 This repository contains rigging assets and related resources for Lila the TV Head Girl, an original character created by Rhio2013PH.
 
